@@ -1,0 +1,48 @@
+TAP version 13
+# Subtest: GET /api/shows reads four show rows from SQLite
+ok 1 - GET /api/shows reads four show rows from SQLite
+  ---
+  duration_ms: 28.260242
+  type: 'test'
+  ...
+# Subtest: GET /api/content includes database-backed shows
+ok 2 - GET /api/content includes database-backed shows
+  ---
+  duration_ms: 4.168444
+  type: 'test'
+  ...
+# (node:632) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: POST /api/requests persists a valid song request in SQLite
+ok 3 - POST /api/requests persists a valid song request in SQLite
+  ---
+  duration_ms: 9.7421
+  type: 'test'
+  ...
+# Subtest: POST /api/requests rejects invalid email
+ok 4 - POST /api/requests rejects invalid email
+  ---
+  duration_ms: 3.740095
+  type: 'test'
+  ...
+# Subtest: POST /api/requests rejects malformed JSON
+ok 5 - POST /api/requests rejects malformed JSON
+  ---
+  duration_ms: 4.019888
+  type: 'test'
+  ...
+# Subtest: unknown endpoint returns 404
+ok 6 - unknown endpoint returns 404
+  ---
+  duration_ms: 1.849584
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 225.933817

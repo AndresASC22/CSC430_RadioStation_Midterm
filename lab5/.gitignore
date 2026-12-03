@@ -1,0 +1,5 @@
+web_service/*.sqlite
+web_service/*.sqlite-shm
+web_service/*.sqlite-wal
+node_modules/
+.env
